@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+**/.vs/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
